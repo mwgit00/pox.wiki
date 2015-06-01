@@ -15,18 +15,24 @@ It uses Python OpenCV for face/eye recognition and a GUI window.  I used the fol
 http://www.jeffreythompson.org/blog/2013/08/22/update-installing-opencv-on-mac-mountain-lion/
 
 It uses pyserial to send and receive commands through a serial port.
+
 http://pyserial.sourceforge.net/
 
-I attempted to use pyttsx to make the computer talk.  It seemed to have issues
-on the Mac so I just used a "say" system call instead.  Here is the link:
+I attempted to use pyttsx to make the computer talk.  It seemed to have issues on the Mac so I just used a "say" system call instead.  Here is the link:
+
 https://pypi.python.org/pypi/pyttsx/1.1
 
-It uses SpeechRecognition to listen for phrases.  I never quite got all the
-kinks out, but it does seem to work pretty well.  Here is the link:
+It uses SpeechRecognition to listen for phrases.  I never quite got all the kinks out, but it still seems to work pretty well.  Here is the link:
 https://pypi.python.org/pypi/SpeechRecognition/
 
 You'll have to install a lot of other stuff to make that work.
 
+**Cascades**
+
+You'll need to find these OpenCV cascade files and put them in the same folder with everything else:
+
+    haarcascade_eye_tree_eyeglasses.xml
+    haarcascade_frontalface_alt.xml
 
 **Virtual Environments**
 
