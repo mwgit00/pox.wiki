@@ -1,4 +1,4 @@
-**Welcome to the POX wiki!**
+## Welcome to the POX wiki!
 
 Why is it called POX?  That's short for Python OpenCV Example.  This project was just an excuse to play with OpenCV and a variety of Python libraries.
 
