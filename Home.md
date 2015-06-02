@@ -10,7 +10,7 @@ My development system:
 
 The application runs a loop that looks for a user's face and eyes.  It can also say phrases and listen for them to be repeated.  It displays a window with the live camera video.  The display includes boxes drawn around the face and eyes along with status info.  It can detect if it loses eye contact with the user for several seconds.  It also counts how many times the user doesn't repeat the expected phrases.  The application can also communicate with an external device through a serial port.
 
-Admittedly, this application as currently written is kinda pointless.  But it could be a good starting point for a robotics or computer vision project.  If you don't want any of the speech or serial stuff, feel free to hack those chunks out of the code.
+Admittedly, this application as currently written is kinda pointless.  But it could be a good starting point for your own robotics or computer vision project.  If you don't want any of the speech or serial stuff, feel free to disable or hack out those chunks out of the code.
 
 **Libraries**
 
@@ -75,7 +75,7 @@ Then I just downloaded the installer for pyaudio and ran it.
 
 https://people.csail.mit.edu/hubert/pyaudio/
 
-## Not Using a Mac?
+# Not Using a Mac?
 
 From what I read, non-Mac versions (or workarounds) exist for everything here.  But I've only tried the Mac stuff.  So you're on your own.  Good luck!
 
