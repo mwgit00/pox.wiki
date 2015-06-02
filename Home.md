@@ -12,7 +12,7 @@ The application runs a loop that looks for a user's face and eyes.  It can also 
 
 Admittedly, this application as currently written is kinda pointless.  But it could be a good starting point for your own robotics or computer vision project.  If you don't want any of the speech or serial stuff, feel free to disable or hack out those chunks out of the code.
 
-**Libraries**
+### Libraries
 
 It uses **Python OpenCV** for face/eye recognition and displaying a GUI window.  I used the following instructions to install it.  As I recall, it went smoothly.  Hopefully the process will work for you too.
 
@@ -30,14 +30,14 @@ It uses **SpeechRecognition** to listen for phrases.  It can capture some audio,
 
 https://pypi.python.org/pypi/SpeechRecognition/
 
-**Cascades**
+### Cascades
 
 You'll need to find these OpenCV cascade files.  I didn't add them to my repository.  They are part of the OpenCV installation.  You can copy them to the same folder with the source code or modify the code to use a path to the installed files.
 
     haarcascade_eye_tree_eyeglasses.xml
     haarcascade_frontalface_alt.xml
 
-**Virtual Environments**
+### Python Virtual Environments
 
 Using Python OpenCV in a virtual environment can come in handy.  I found steps to set that up after doing some googling.  After installing Python OpenCV system-wide, I had to open a terminal and do these steps to set up my virtual environment (where virtopencv is just an example of virtual environment name):
 
@@ -52,7 +52,7 @@ Then I issued the following commands to see if it worked.  You'll get errors if 
     python
     import cv
 
-**Speech Recognition**
+### Speech Recognition
 
 Here are some of the hoops I had to go through to install the SpeechRecognition stuff.  All the steps are mentioned in its documentation page but I have also described them here.
 
@@ -75,7 +75,7 @@ Then I just downloaded the installer for pyaudio and ran it.
 
 https://people.csail.mit.edu/hubert/pyaudio/
 
-# Not Using a Mac?
+### Not Using a Mac?
 
 From what I read, non-Mac versions (or workarounds) exist for everything here.  But I've only tried the Mac stuff.  So you're on your own.  Good luck!
 
