@@ -26,7 +26,7 @@ I attempted to use **pyttsx** to make the computer talk.  It seemed to have issu
 
 https://pypi.python.org/pypi/pyttsx/1.1
 
-It uses SpeechRecognition to listen for phrases.  It can capture some audio, convert it to a usable file format, and ship it off to the Google API which does the recognition, and sends a result back.  The latency is quite noticeable.  You'll also have to install a lot of other stuff to make that work (details below).  I didn't experiment with all the tuning parameters, but it still seems to work well in a quiet room.  Here is the link:
+It uses **SpeechRecognition** to listen for phrases.  It can capture some audio, convert it to a usable file format, and ship it off to the Google API which does the recognition, and sends a result back.  The latency is quite noticeable.  You'll also have to install a lot of other stuff to make that work (details below).  I didn't experiment with all the tuning parameters, but it still seems to work well in a quiet room.  Here is the link:
 
 https://pypi.python.org/pypi/SpeechRecognition/
 
@@ -77,5 +77,5 @@ https://people.csail.mit.edu/hubert/pyaudio/
 
 ## Not Using a Mac?
 
-From what I read, non-Mac versions (or workarounds) exist for everything here.  But I've only done the Mac stuff.  So you're on your own.  Good luck!
+From what I read, non-Mac versions (or workarounds) exist for everything here.  But I've only tried the Mac stuff.  So you're on your own.  Good luck!
 
