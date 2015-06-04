@@ -34,7 +34,7 @@ https://pypi.python.org/pypi/SpeechRecognition/
 
 ### Cascades
 
-You'll need to find these OpenCV cascade files.  I didn't add them to my repository.  They are part of the OpenCV installation.  You can copy them to the same folder with the source code or modify the code to use a path to the installed files.
+You'll need to find these OpenCV cascade files.  They're used for face and eye recognition.  I didn't add them to my repository.  They are part of the OpenCV installation.  You can copy them to the same folder with the source code or modify the code to use a path to the installed files.
 
     haarcascade_eye_tree_eyeglasses.xml
     haarcascade_frontalface_alt.xml
