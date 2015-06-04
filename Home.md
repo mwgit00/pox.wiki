@@ -8,10 +8,11 @@ My development system:
 * Python 2.7.6.
 * XCode installed
 * PyCharm IDE
+* OpenCV 2.4.10
 
-The application runs a loop that looks for a user's face and eyes.  It can also say phrases and listen for them to be repeated.  It displays a window with the live camera video.  The display includes boxes drawn around the face and eyes along with status info.  It can detect if it loses eye contact with the user for several seconds.  It also counts how many times the user doesn't repeat the expected phrases.  The application can also communicate with an external device through a serial port.
+The application runs a loop that looks for a user's face and eyes.  It can also say phrases and listen for them to be repeated (listen-and-repeat mode).  It displays a window with the live camera video.  The display includes boxes drawn around the face and eyes along with status info.  It can detect if it loses eye contact with the user for several seconds.  It also detects failures to repeat the expected phrases.  If the user avoids eye contact, or there are three failures in a row in listen-and-repeat mode, the application will send a command over the serial port to an external device.
 
-Admittedly, this application as currently written is kinda pointless.  But it could be a good starting point for your own robotics or computer vision project.  If you don't want any of the speech or serial stuff, feel free to disable or hack out those chunks out of the code.
+Admittedly, this application as currently written is kinda pointless.  But it could be a good starting point for your own robotics or computer vision project.  It shows how to make a bunch of different tasks work together.  If you don't want any of the speech or serial stuff, feel free to disable or hack out those chunks out of the code.
 
 ### Libraries
 
@@ -23,7 +24,7 @@ It uses **pyserial** to send and receive commands through a serial port.  I used
 
 http://pyserial.sourceforge.net/
 
-I attempted to use **pyttsx** to make the computer talk.  It seemed to have issues on the Mac so I just used the built-in "say" system call instead.  If you try to get this running on Windows, you may still need to use that library.  Here is the link:
+I attempted to use **pyttsx** to make the computer talk.  It seems to have issues on the Mac.  So I just used the Mac's built-in "say" system call instead.  If you try to get this running on another OS, you may be able to use that library.  Here is the link:
 
 https://pypi.python.org/pypi/pyttsx/1.1
 
@@ -55,15 +56,15 @@ Then I issued the following commands to see if it worked.  You'll get errors if 
 
 ### Speech Recognition
 
-Here are some of the hoops I had to go through to install the SpeechRecognition stuff.  All the steps are mentioned in its documentation page but I have also described them here.
+Here are some of the hoops I had to go through to install the SpeechRecognition stuff.  All the steps are mentioned in its documentation page but I have also described them here with additional details.
 
     pip install SpeechRecognition
 
-Then I had to install the **flac** command line tool (Mac):
+I had to install the **flac** command line tool.  It's used to convert captured audio into something that the Google API can process.  On my Mac, I used:
 
     brew install flac
 
-Then I needed to install PortAudio.
+Then I needed to install **PortAudio**.
 
 http://www.portaudio.com/
 
@@ -72,11 +73,11 @@ I downloaded the **pa_stable_v19_20140130.tgz** file and followed the instructio
     ./configure && make
     sudo make install
 
-Then I just downloaded the installer for pyaudio and ran it.
+Finally, I just downloaded the installer for **pyaudio** and ran it.
 
 https://people.csail.mit.edu/hubert/pyaudio/
 
 ### Not Using a Mac?
 
-From what I read, non-Mac versions (or workarounds) exist for everything here.  But I've only tried the Mac stuff.  So you're on your own.  Good luck!
+From what I read, non-Mac versions (or workarounds) exist for everything here.  You could probably get a very similar application running on Windows or Linux after a few code changes.  But I've only tried the Mac stuff.  So you're on your own.  Good luck!
 
