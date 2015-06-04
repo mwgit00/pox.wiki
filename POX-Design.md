@@ -18,7 +18,7 @@ The main application loop is driven by the OpenCV frame acquisition and keyboard
 
 **Serial RX**
 
-The application can communicate with an external serial device.  For this demo program, the serial device has a binary command format.  A command is composed of an address byte, a size byte, and 1-8 data bytes.  Here is the state machine for handling incoming serial bytes and extracting commands from it.
+The application can communicate with an external serial device.  The protocol and device don't really matter for this demo.  The code just provides a starting point for working with a serial port.  For the sake of example, the serial device has a binary command format with an initial address byte, then a size byte, and finally 1-8 data bytes.  Here is the state machine for receiving incoming serial bytes and extracting commands from it:
 
 ![](https://github.com/mw0868/pox/blob/master/docs/fsm_cmd_rx.png)
 
@@ -35,6 +35,8 @@ The daemons can receive commands through a Queue and pass back events to the mai
 
 ## Python Unit Tests
 
-Any source file starting with "test" is a unit test.  There are tests for the state machines and serial stuff.  It's not exhaustive by any means.  I just wanted to try out the unit test stuff.  This will run them all:
+Any source file starting with "test" is a unit test.  There are tests for the state machines and serial stuff.  It's not a very big suite of tests.  I just wanted to try out Python's built-in unit test stuff.  This is the standard command to run all unit tests in a folder:
 
     python -m unittest discover
+
+The tests for the serial RX state machine will fail if you don't have a serial device that supports the same command format.
