@@ -7,6 +7,7 @@ My development system:
 * Mac OS X Yosemite 10.10.3
 * Python 2.7.6.
 * XCode installed
+* PyCharm IDE
 
 The application runs a loop that looks for a user's face and eyes.  It can also say phrases and listen for them to be repeated.  It displays a window with the live camera video.  The display includes boxes drawn around the face and eyes along with status info.  It can detect if it loses eye contact with the user for several seconds.  It also counts how many times the user doesn't repeat the expected phrases.  The application can also communicate with an external device through a serial port.
 
