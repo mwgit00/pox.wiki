@@ -2,14 +2,25 @@ The POX project has examples of some useful techniques.
 
 ## Event-Driven State Machines
 
-Timeout events and task-completion events drive state machines.  The main application loop is driven by the OpenCV frame acquisition and keyboard input handling.  Here is the flow:
+The application is a bunch of state machines.  Timeout events and task-completion events drive things.  The state machines are implemented with if-then-else statements.  There are other ways to make a state machine, but I like the if-then-else approach.  It's similar to following along in a state machine diagram:  "If I'm in state X and get event A then transition to state Y."
 
-1. Grab image
-2. Run face recognition
-3. See if any other events occurred
-4. Apply events to state machines
-5. Check keyboard input
-6. Go to Step 1.
+**Main Loop**
+
+The main application loop is driven by the OpenCV frame acquisition and keyboard input handling.  Here is the flow:
+
+1. Grab image.
+2. Run face recognition.  Put its result in event list.
+3. See if any other events occurred (messages from helper tasks).  Put them in event list.
+4. Update state machine timers and check for timeouts.  Put them in event list.
+5. Apply event list to state machines.
+6. Check keyboard input with a 1ms wait.  Put any keypress in event list (for next iteration).
+7. Go to Step 1.
+
+**Serial RX**
+
+The application can communicate with an external serial device.  For this demo program, the serial device has a binary command format.  A command is composed of an address byte, a size byte, and 1-8 data bytes.  Here is the state machine for handling incoming serial bytes and extracting commands from it.
+
+![](https://github.com/mw0868/pox/blob/master/docs/fsm_cmd_rx.png)
 
 ## Python Threads (Daemons)
 
@@ -20,7 +31,7 @@ There are daemons for the following:
 * Serial TX
 * Serial RX
 
-The daemons can receive commands through a Queue and pass back events to the main app through a Queue.  Was using daemon threads the best way to go?  Dunno.  Seems to work though.
+The daemons can receive commands through a Queue and pass back events to the main app through a Queue.  Daemons are easy to set up and tear themselves down automatically when the application ends.  Was using daemon threads the best way to go?  Dunno.  Seems to work though.
 
 ## Python Unit Tests
 
