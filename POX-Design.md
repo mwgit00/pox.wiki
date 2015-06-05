@@ -16,6 +16,12 @@ The main application loop is driven by the OpenCV frame acquisition and keyboard
 6. Check keyboard input with a 1ms wait.  Put any keypress in event list (for next iteration).
 7. Go to Step 1.
 
+**Listen-and-Repeat Mode**
+
+While the main state machine is running, a "Listen-and-Repeat" mode can be enabled.  In this mode, the application periodically speaks phrases and waits for them to be repeated back.
+
+![](https://github.com/mw0868/pox/blob/master/docs/pox_fsm_lar.png)
+
 **Serial RX**
 
 The application can communicate with an external serial device.  The protocol and device don't really matter for this demo.  The code just provides a starting point for working with a serial port.  For the sake of example, the serial device has a binary command format with an initial address byte, then a size byte, and finally 1-8 data bytes.  Here is the state machine for receiving incoming serial bytes and extracting commands from it:
