@@ -1,6 +1,6 @@
 ## Welcome to the POX wiki!
 
-Why is it called POX?  That's short for Python OpenCV Example.  This project was just an excuse to play with OpenCV and a variety of Python libraries.
+Why is it called POX?  That's short for **P**ython **O**penCV E**X**ample.  This project was just an excuse to play with OpenCV and a variety of Python libraries.
 
 My development system:
 
