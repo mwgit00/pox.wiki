@@ -16,9 +16,15 @@ The main application loop is driven by the OpenCV frame acquisition and keyboard
 6. Check keyboard input with a 1ms wait.  Put any keypress in event list (for next iteration).
 7. Go to Step 1.
 
+**Face Monitoring Mode**
+
+At start-up, the application opens a window showing the live camera view with boxes drawn around a face and eyes if they have been detected.  A keypress can activate face monitoring mode.  It checks for continued detection of face and eyes.  If they haven't been detected for several seconds, an external action is triggered.
+
+![](https://github.com/mwgit00/pox/blob/master/docs/fsm_face.png)
+
 **Listen-and-Repeat Mode**
 
-While the main state machine is running, a "Listen-and-Repeat" mode can be enabled.  In this mode, the application periodically speaks phrases and waits for them to be repeated back.
+While the face monitoring state machine is running, a "Listen-and-Repeat" mode can be enabled.  In this mode, the application periodically speaks phrases and waits for them to be repeated back.
 
 ![](https://github.com/mw0868/pox/blob/master/docs/pox_fsm_lar.png)
 
