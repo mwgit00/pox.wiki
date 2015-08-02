@@ -52,3 +52,20 @@ Any source file starting with "test" is a unit test.  There are tests for the st
     python -m unittest discover
 
 The tests for the serial RX state machine will fail if you don't have a serial device that supports the same command format.
+
+## Monitor Window and Key Options
+
+After being launched from the console, the application displays the live camera view in a window.  Boxes are drawn around detected facial features.  Status displays in the upper left display details for the current operating mode.  The application can be controlled by clicking in the window to gain focus and then entering key presses.  The control keys are listed below.  This is also the help menu that is displayed in the console when "?" is pressed.
+
+    ? - Display help.
+    1 - Toggle eye detection.
+    2 - Toggle smile detection.
+    g - Go. Restarts monitoring.
+    h - Halt. Stops monitoring and any external action.
+    L - Start scripted speech mode.  Only valid when monitoring.
+    M - Make MOV movie file from recorded video frames.
+    s - (Test) Say next phrase from file.
+    r - (Test) Recognize phrase that was last spoken.
+    Q - Quit.
+    V - Toggle video recording.
+    ESC - Quit.
