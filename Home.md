@@ -12,6 +12,8 @@ My development system:
 
 The application runs a loop that looks for a user's face and eyes.  It can also say phrases and listen for them to be repeated (listen-and-repeat mode).  It displays a window with the live camera video.  The display includes boxes drawn around the face and eyes along with status info.  It can detect if it loses eye contact with the user for several seconds.  It also detects failures to repeat the expected phrases.  If the user avoids eye contact, or there are three failures in a row in listen-and-repeat mode, the application will send a command over the serial port to an external device.
 
+I recently added smile detection but it's a little flaky so I added a way to enable/disable it.
+
 Admittedly, this application as currently written is kinda pointless.  But it could be a good starting point for your own robotics or computer vision project.  It shows how to make a bunch of different tasks work together.  If you don't want any of the speech or serial stuff, feel free to disable or hack out those chunks out of the code.
 
 ### Libraries
@@ -34,10 +36,11 @@ https://pypi.python.org/pypi/SpeechRecognition/
 
 ### Cascades
 
-You'll need to find these OpenCV cascade files.  They're used for face and eye recognition.  I didn't add them to my repository.  They are part of the OpenCV installation.  You can copy them to the same folder with the source code or modify the code to use a path to the installed files.
+You'll need to find these OpenCV cascade files.  They're used for face, eye, and smile recognition.  I didn't add them to my repository.  They are part of the OpenCV installation.  You can copy them to the same folder with the source code or modify the code to use a path to the installed files.
 
     haarcascade_eye_tree_eyeglasses.xml
     haarcascade_frontalface_alt.xml
+    haarcascade_smile.xml
 
 ### Python Virtual Environments
 
