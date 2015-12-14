@@ -89,7 +89,7 @@ I recently started getting messages like this:
     for this will be removed in a future release. Also, this makes the host incompatible with version 3
     audio units. Please transition to the API's in AudioComponent.h.
 
-I don't know which particular piece is causing that.  It might be **PortAudio* since it's kinda old.
+I don't know which particular piece is causing that.  It might be **PortAudio** since it's kinda old.
 
 ### Not Using a Mac?
 
