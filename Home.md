@@ -4,8 +4,8 @@ Why is it called POX?  That's short for **P**ython **O**penCV E**X**ample.  This
 
 My development system:
 
-* Mac OS X Yosemite 10.10.3
-* Python 2.7.6.
+* Mac OS X El Capitan 10.11.2
+* Python 2.7.10
 * XCode installed
 * PyCharm IDE
 * OpenCV 2.4.10
@@ -33,6 +33,8 @@ https://pypi.python.org/pypi/pyttsx/1.1
 It uses **SpeechRecognition** to listen for phrases.  It can capture some audio, convert it to a usable file format, and ship it off to the Google API which does the recognition, and sends a result back.  The latency is quite noticeable.  You'll also have to install a lot of other stuff to make that work (details below).  I didn't experiment with all the tuning parameters, but it still seems to work well in a quiet room.  Here is the link:
 
 https://pypi.python.org/pypi/SpeechRecognition/
+
+The latest version of that package supports some other text-to-speech APIs, but I've only tried the Google one.
 
 ### Cascades
 
@@ -79,6 +81,15 @@ I downloaded the **pa_stable_v19_20140130.tgz** file and followed the instructio
 Finally, I just downloaded the installer for **pyaudio** and ran it.
 
 https://people.csail.mit.edu/hubert/pyaudio/
+
+I recently started getting messages like this:
+
+    2015-12-13 18:48:03.579 python[1721:122212] 18:48:03.579 WARNING:  140: This application, or a
+    library it uses, is using the deprecated Carbon Component Manager for hosting Audio Units. Support
+    for this will be removed in a future release. Also, this makes the host incompatible with version 3
+    audio units. Please transition to the API's in AudioComponent.h.
+
+I don't know which particular piece is causing that.  It might be **PortAudio* since it's kinda old.
 
 ### Not Using a Mac?
 
