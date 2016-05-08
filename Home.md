@@ -2,8 +2,6 @@
 
 
 ***
-_5/8/2016 -- Speech Recognition currently does not work.  I upgraded it to 3.4.3 but it needs PyAudio 0.2.9.  I have PyAudio 0.2.8 and so far the upgrade keeps failing._
-***
 
 Why is it called POX?  That's short for **P**ython **O**penCV E**X**ample.  This project was just an excuse to play with OpenCV and a variety of Python libraries.
 
@@ -97,6 +95,10 @@ I recently started getting messages like this:
     audio units. Please transition to the API's in AudioComponent.h.
 
 I don't know which particular piece is causing that.  It might be **PortAudio** since it's kinda old.
+
+I had some difficulty when upgrading **PyAudio** to 0.2.9.  When I built the **PortAudio** library, I created a separate directory for it.  I think I manually copied its **portaudio.h** to /usr/local/include.  To do the upgrade, I also had to create a symbolic link to its **pa_mac_core.h** in /usr/local/include.  Then I had to run this gory instruction which I found on the web:
+
+    sudo pip install --upgrade --global-option='build_ext' --global-option='-I/usr/local/include' --global-option='-L/usr/local/lib' PyAudio
 
 ### Not Using a Mac?
 
