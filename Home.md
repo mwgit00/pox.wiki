@@ -4,7 +4,7 @@ Why is it called POX?  That's short for **P**ython **O**penCV E**X**ample.  This
 
 My development system:
 
-* Mac OS X El Capitan 10.11.2
+* Mac OS X El Capitan 10.11.4
 * Python 2.7.10
 * XCode installed
 * PyCharm IDE
@@ -15,6 +15,8 @@ The application runs a loop that looks for a user's face and eyes.  It can also 
 I recently added smile detection but it's a little flaky so I added a way to enable/disable it.
 
 Admittedly, this application as currently written is kinda pointless.  But it could be a good starting point for your own robotics or computer vision project.  It shows how to make a bunch of different tasks work together.  If you don't want any of the speech or serial stuff, feel free to disable or hack out those chunks out of the code.
+
+(There may also be some bugs in the speech recognition logic, especially if a face recognition failure occurs while waiting for the phrase to be repeated.)
 
 ### Libraries
 
