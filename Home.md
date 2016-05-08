@@ -1,5 +1,10 @@
 ## Welcome to the POX wiki!
 
+
+***
+5/8/2016 -- Speech Recognition currently does not work.  I upgraded it to 3.4.3 but it needs PyAudio 0.2.9.  I have PyAudio 0.2.8 and so far the upgrade keeps failing.
+***
+
 Why is it called POX?  That's short for **P**ython **O**penCV E**X**ample.  This project was just an excuse to play with OpenCV and a variety of Python libraries.
 
 My development system:
