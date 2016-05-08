@@ -21,6 +21,8 @@ Admittedly, this application as currently written is kinda pointless.  But it co
 
 (There may also be some bugs in the speech recognition logic, especially if a face recognition failure occurs while waiting for the phrase to be repeated.)
 
+***
+
 ### Libraries
 
 It uses **Python OpenCV** for face/eye recognition and displaying a GUI window.  I used the following instructions to install it.  As I recall, it went smoothly.  Hopefully the process will work for you too.
@@ -99,6 +101,8 @@ I don't know which particular piece is causing that.  It might be **PortAudio** 
 I had some difficulty when upgrading **PyAudio** to 0.2.9.  When I built the **PortAudio** library, I created a separate directory for it.  I think I manually copied its **portaudio.h** to /usr/local/include.  To do the upgrade, I also had to create a symbolic link to its **pa_mac_core.h** in /usr/local/include.  Then I had to run this gory instruction which I found on the web:
 
     sudo pip install --upgrade --global-option='build_ext' --global-option='-I/usr/local/include' --global-option='-L/usr/local/lib' PyAudio
+
+***
 
 ### Not Using a Mac?
 
